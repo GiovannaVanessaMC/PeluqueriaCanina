@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Fondo cuadrado redondeado verde olivo -->
+  <rect width="32" height="32" rx="7" fill="#4d7c0f"/>
+
+  <!-- Flor estilizada (pétalos) -->
+  <!-- Pétalo arriba -->
+  <ellipse cx="16" cy="10" rx="3" ry="5" fill="#a3e635" opacity="0.95"/>
+  <!-- Pétalo abajo -->
+  <ellipse cx="16" cy="22" rx="3" ry="5" fill="#a3e635" opacity="0.95"/>
+  <!-- Pétalo izquierda -->
+  <ellipse cx="10" cy="16" rx="5" ry="3" fill="#a3e635" opacity="0.95"/>
+  <!-- Pétalo derecha -->
+  <ellipse cx="22" cy="16" rx="5" ry="3" fill="#a3e635" opacity="0.95"/>
+  <!-- Pétalo diagonal arriba-izq -->
+  <ellipse cx="11.5" cy="11.5" rx="3" ry="4.5" fill="#84cc16" opacity="0.85" transform="rotate(-45 11.5 11.5)"/>
+  <!-- Pétalo diagonal arriba-der -->
+  <ellipse cx="20.5" cy="11.5" rx="3" ry="4.5" fill="#84cc16" opacity="0.85" transform="rotate(45 20.5 11.5)"/>
+  <!-- Pétalo diagonal abajo-izq -->
+  <ellipse cx="11.5" cy="20.5" rx="3" ry="4.5" fill="#84cc16" opacity="0.85" transform="rotate(45 11.5 20.5)"/>
+  <!-- Pétalo diagonal abajo-der -->
+  <ellipse cx="20.5" cy="20.5" rx="3" ry="4.5" fill="#84cc16" opacity="0.85" transform="rotate(-45 20.5 20.5)"/>
+
+  <!-- Centro de la flor: círculo dorado arena -->
+  <circle cx="16" cy="16" r="4.5" fill="#ca8a04"/>
+  <circle cx="16" cy="16" r="3" fill="#fbbf24"/>
+</svg>

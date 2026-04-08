@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios — Vanessa's Mimitos</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <rect width='100' height='100' rx='22' fill='%2365a30d'/><text y='.9em' font-size='68' x='12'>🌿</text></svg>">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="scroll-bar" id="scrollBar"></div>
+
+<nav class="navbar-mm" id="navbarMain">
+  <div class="container d-flex align-items-center justify-content-between">
+    <a href="../index.html" class="nm-brand">
+      <div class="nm-logo"><i class="bi bi-flower1"></i></div>
+      <div class="nm-name">Vanessa's Mimitos</div>
+    </a>
+    <button class="nm-toggler d-lg-none" id="navToggler"><i class="bi bi-list"></i></button>
+    <div class="d-none d-lg-flex align-items-center gap-1">
+      <a href="../index.html" class="nm-link"><i class="bi bi-house"></i> Inicio</a>
+      <a href="servicios.html" class="nm-link"><i class="bi bi-scissors"></i> Servicios</a>
+      <a href="mascotas.html"  class="nm-link"><i class="bi bi-heart"></i> Mascotas</a>
+      <a href="citas.html"     class="nm-link"><i class="bi bi-calendar3"></i> Citas</a>
+    </div>
+    <a href="citas.html" class="nm-cta d-none d-lg-inline-flex">
+      <i class="bi bi-calendar3-plus"></i> Reservar cita
+    </a>
+  </div>
+  <div class="nm-mobile" id="navMobile">
+    <div class="container py-3 d-flex flex-column gap-1">
+      <a href="../index.html" class="nm-link-mob"><i class="bi bi-house"></i> Inicio</a>
+      <a href="servicios.html" class="nm-link-mob"><i class="bi bi-scissors"></i> Servicios</a>
+      <a href="mascotas.html"  class="nm-link-mob"><i class="bi bi-heart"></i> Mascotas</a>
+      <a href="citas.html"     class="nm-link-mob"><i class="bi bi-calendar3"></i> Citas</a>
+      <a href="citas.html" class="btn-celeste mt-2 justify-content-center"><i class="bi bi-calendar3-plus"></i> Reservar</a>
+    </div>
+  </div>
+</nav>
+
+<div class="pg-hero">
+  <div class="container pg-hero-content">
+    <div class="pg-breadcrumb">
+      <a href="../index.html">Inicio</a><span>›</span><span>Servicios</span>
+    </div>
+    <div class="row align-items-center">
+      <div class="col-md-8">
+        <h1><i class="bi bi-leaf me-2"></i>Servicios</h1>
+        <p>Tratamientos profesionales adaptados a cada raza y tamaño</p>
+      </div>
+      <div class="col-md-4 text-md-end mt-3 mt-md-0">
+        <a href="citas.html" class="btn-white" style="font-size:.85rem;padding:.6rem 1.4rem;">
+          <i class="bi bi-calendar3-plus"></i> Reservar cita
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container" style="padding:3rem 0 5rem;">
+
+  <div class="mb-5 rounded-4 overflow-hidden" style="height:260px;position:relative;">
+    <img src="https://placedog.net/1400/280?id=7"
+         style="width:100%;height:100%;object-fit:cover;object-position:center 40%;" alt="Peluquería">
+    <div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(12,74,110,.75),transparent 65%);display:flex;flex-direction:column;justify-content:center;padding:2rem 2.5rem;">
+      <div style="color:var(--c200);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.4rem;">Catálogo completo</div>
+      <div style="font-family:var(--font-display);color:white;font-size:clamp(1.3rem,3vw,2rem);font-weight:700;line-height:1.2;">Desde el baño básico<br>hasta el pack premium</div>
+    </div>
+  </div>
+
+  <div class="svc-grid" id="serviciosGridFull"></div>
+
+  <div class="mt-5 p-4 rounded-4 d-flex flex-column flex-md-row align-items-md-center gap-4"
+       style="background:var(--c50);border:1px solid var(--c100);">
+    <div style="flex:1;">
+      <div style="font-weight:800;color:var(--c900);margin-bottom:.3rem;">Atendemos todas las razas</div>
+      <div style="font-size:.875rem;color:var(--gray-500);">Chihuahuas, Golden Retrievers, Pastores… Adaptamos cada tratamiento al pelaje de tu perro.</div>
+    </div>
+    <a href="mascotas.html" class="btn-celeste" style="white-space:nowrap;flex-shrink:0;">
+      <i class="bi bi-plus-circle"></i> Registrar mascota
+    </a>
+  </div>
+
+  <div class="row g-3 mt-4">
+    <div class="col-4"><img src="https://placedog.net/500/200?id=8" class="w-100 rounded-4" style="height:180px;object-fit:cover;" alt="Raza 1"></div>
+    <div class="col-4"><img src="https://placedog.net/500/200?id=9" class="w-100 rounded-4" style="height:180px;object-fit:cover;" alt="Raza 2"></div>
+    <div class="col-4"><img src="https://placedog.net/500/200?id=10" class="w-100 rounded-4" style="height:180px;object-fit:cover;" alt="Raza 3"></div>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="ft-brand"><div class="ft-logo"><i class="bi bi-flower1"></i></div>Vanessa's Mimitos</div>
+        <p class="ft-desc">Peluquería canina profesional en Madrid. Más de 8 años cuidando a los mejores peludos.</p>
+        <div class="ft-socials">
+          <a href="#" class="ft-social"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="ft-social"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="ft-social"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <p class="ft-heading">Secciones</p>
+        <ul class="ft-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="mascotas.html">Mascotas</a></li>
+          <li><a href="citas.html">Citas</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <p class="ft-heading">Horario</p>
+        <ul class="ft-links">
+          <li class="d-flex justify-content-between"><span>Lun – Vie</span><b style="color:rgba(255,255,255,.7)">9:00–20:00</b></li>
+          <li class="d-flex justify-content-between"><span>Sábados</span><b style="color:rgba(255,255,255,.7)">9:00–14:00</b></li>
+          <li class="d-flex justify-content-between"><span>Domingos</span><span style="color:rgba(255,255,255,.25)">Cerrado</span></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <p class="ft-heading">Contacto</p>
+        <div class="ft-contact"><i class="bi bi-geo-alt"></i><span>Calle de las Flores, 42, Madrid</span></div>
+        <div class="ft-contact"><i class="bi bi-telephone"></i><a href="tel:+34612345678">+34 612 345 678</a></div>
+      </div>
+    </div>
+    <hr class="ft-hr">
+    <div class="ft-bottom">
+      <span>© 2026 Vanessa's Mimitos</span>
+      <span>Desarrollado por <strong>Giovanna Vanessa Milla Cano</strong></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/app.js"></script>
+</body>
+</html>
